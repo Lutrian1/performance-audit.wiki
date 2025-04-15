@@ -60,7 +60,13 @@ Volgens pagespeed insights is de desktop snelheid dermate sneller vergeleken met
 
 ### Watefall:
 
-![image](https://github.com/user-attachments/assets/b8a9eeb7-6bd3-400c-b849-edf772ac7ff8)
+![waterfall](https://github.com/user-attachments/assets/994a2858-44ac-4969-8403-f57f53cacc4a)
+
+### Uitleg
+
+De waterfall laat zien in welke volgorde bepaalde content wordt ingeladen, en hoelang dit duurt om in te laden. Je kan zien hoe het ongeveer 2.5 seconde duurt om de belangrijkste content (HTML) in te laden van de site, hierbij zit ook verbinding met de server. Vervolgens kan je zien hoelang het duurt om bepaalde css in te laden van de site. Je ziet hoe het meerdere dingen tegelijk uitvoert. Dit heeft te maken met de CPU die met meerdere cores werkt. Hoe ouder de telefoon, hoe minder cores, en hoe minder hij tegelijk kan renderen. Je kan vaak zien hoe een image het langste duurt om in te laden. 
+
+
 
 
 
