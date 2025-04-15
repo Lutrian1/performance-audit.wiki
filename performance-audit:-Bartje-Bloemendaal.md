@@ -52,6 +52,16 @@ Positief:
 
 Volgens pagespeed insights is de desktop snelheid dermate sneller vergeleken met mijn lighthouse test.
 
+# WebPageTest
+
+## Totale score:
+
+![image](https://github.com/user-attachments/assets/a5541269-ab72-449f-a8e0-d2aa3d29252b)
+
+### Watefall:
+
+![image](https://github.com/user-attachments/assets/ad018e44-44c0-4c3b-b0d0-84aedbd34b0e)
+
 
 
 
