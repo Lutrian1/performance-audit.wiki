@@ -60,7 +60,8 @@ Volgens pagespeed insights is de desktop snelheid dermate sneller vergeleken met
 
 ### Watefall:
 
-![image](https://github.com/user-attachments/assets/ad018e44-44c0-4c3b-b0d0-84aedbd34b0e)
+![image](https://github.com/user-attachments/assets/b8a9eeb7-6bd3-400c-b849-edf772ac7ff8)
+
 
 
 
