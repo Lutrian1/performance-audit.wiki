@@ -38,6 +38,22 @@ Positief:
 ### Verschillen mobile:
 
 1. De desktop test had dezelfde diagnostics als de mobile test. Alleen was de snelheid slomer, omdat nu meer content wordt ingeladen.
+2. Een ander belangrijk ding is dat deze site (volgensmij) volledig is ingeladen met javascript.
+
+# PageSpeed Insights
+
+## Resultaat:
+
+![image](https://github.com/user-attachments/assets/bbe30803-6e7e-4efa-9eda-b7291d1107a9)
+
+### Verschillen:
+
+![image](https://github.com/user-attachments/assets/4d61d483-156d-4b56-8a2a-064e278f3f62)
+
+Volgens pagespeed insights is de desktop snelheid dermate sneller vergeleken met mijn lighthouse test.
+
+
+
 
 
 
