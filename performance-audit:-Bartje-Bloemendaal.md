@@ -19,11 +19,11 @@ Negatief:
 4. **_Eliminate render-blocking resources:_** Heeft denk ik te maken met hoe de code is geschreven en de plaats van code.
 5. **_Reduce unused CSS :_** Veel css in de site word niet gebruikt, waardoor het word geflagged.
 6. **_Page didn't prevent back/forward cache restoration :_** vele navigaties worden uitgevoerd door heen en terug te gaan, wat de site kan vertragen?
-7. **_Preload Largest Contentful Paint image : _** Het is belangrijk om de images voor te laden om de LCP te verbeteren
-8. **_Image elements do not have explicit width and height : _** Deze is vanzelf sprekend. De images missen een width en height die kan worden aangepast in css.
-9. **_Serve static assets with an efficient cache policy : _** Heeft (denk ik) te maken dat het belangrijk is om bepaalde statische assets (zoals images) op een optimale manier op te slaan.
-10. **_Properly size images : _** Ervoor zorgen dat gerendere images niet groter zijn in de site dan de orginele.
-11. **_Avoid serving legacy JavaScript to modern browsers : _** Te maken met bijvoorbeeld styling in javascript. Omdat css (samen met HTML) als eerste word ingeladen in een DOM, duurt het langer om met javascript bepaalde styling in css aan te passen.
+7. **_Preload Largest Contentful Paint image :_** Het is belangrijk om de images voor te laden om de LCP te verbeteren
+8. **_Image elements do not have explicit width and height :_** Deze is vanzelf sprekend. De images missen een width en height die kan worden aangepast in css.
+9. **_Serve static assets with an efficient cache policy_** Heeft (denk ik) te maken dat het belangrijk is om bepaalde statische assets (zoals images) op een optimale manier op te slaan.
+10. **_Properly size images_** Ervoor zorgen dat gerendere images niet groter zijn in de site dan de orginele.
+11. **_Avoid serving legacy JavaScript to modern browsers :_** Te maken met bijvoorbeeld styling in javascript. Omdat css (samen met HTML) als eerste word ingeladen in een DOM, duurt het langer om met javascript bepaalde styling in css aan te passen.
 
 Positief: 
 
@@ -35,7 +35,9 @@ Positief:
 
 ![image](https://github.com/user-attachments/assets/6992b30e-6d44-4115-9dc6-3a5ba579c742)
 
-### Diagnostics:
+### Verschillen mobile:
+
+1. De desktop test had dezelfde diagnostics als de mobile test. Alleen was de snelheid slomer, omdat nu meer content wordt ingeladen.
 
 
 
